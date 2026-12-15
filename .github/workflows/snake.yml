@@ -29,6 +29,8 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
             dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
+            dist/github-snake-xnet.svg?color_snake=#adebb3&color_dots=#161b22,#1f3a24,#3d6e44,#6fae77,#adebb3
+            dist/github-snake-xnet-light.svg?color_snake=#2f7a3a&color_dots=#ebedf0,#c6e9ca,#8fd19a,#4fa860,#2f7a3a
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       # Step 3: Deploy the generated files to the 'output' branch
